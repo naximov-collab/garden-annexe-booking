@@ -2,7 +2,7 @@
   "_readme": "Single source of truth for prices, rules and contact details. Values marked TODO are placeholders — replace before launch. This file is public, so never put secrets here.",
   "siteUrl": "https://caterhamannexe.co.uk",
   "name": "The Garden Annexe",
-  "locality": "Caterham Valley, Surrey",
+  "locality": "Surrey",
   "placeholderPrices": true,
   "currency": "GBP",
   "nightlyRate": 95,

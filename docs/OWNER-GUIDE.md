@@ -1,6 +1,6 @@
 # The Garden Annexe: direct booking website
 
-A lightweight, SEO-friendly site for taking direct bookings for The Garden Annexe, Caterham. It is hosted on **Cloudflare Pages (free tier)**.
+A lightweight, SEO-friendly site for taking direct bookings for The Garden Annexe, Surrey. It is hosted on **Cloudflare Pages (free tier)**.
 
 - Static HTML, CSS and vanilla JS. No framework and no build step. The first screen is about 60 KB on a phone and 120 KB on desktop, and all images are AVIF/WebP with responsive sizes.
 - An availability calendar with same-day turnover, a minimum stay, and live prices from `config.json`.
@@ -80,7 +80,7 @@ All of these are in `public/config.json` unless noted otherwise:
 - `deposit.amount`, `minNights`, `checkInTime`, `checkOutTime`. The check-in and check-out times also appear in the JSON-LD in `index.html` and in `terms/`.
 - `contact.email` and `contact.whatsapp`. Use your own details, not the agency's. The contact links stay hidden while these are blank.
 - Every `[TODO]` in `terms/` and `privacy/`, especially the cancellation policy.
-- Location: the site deliberately shows only **"Caterham Valley, Surrey"**. The house number and lockbox details are sent after booking.
+- Location: the site deliberately shows only **"Surrey"**. The house number and lockbox details are sent after booking.
 
 ## Deploy to Cloudflare Pages
 
