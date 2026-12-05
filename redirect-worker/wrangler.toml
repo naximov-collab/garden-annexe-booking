@@ -1,0 +1,15 @@
+# Tiny Worker that 301-redirects the spare domains to https://caterhamannexe.co.uk
+# Deploy:  cd redirect-worker; wrangler deploy
+# Custom domains create their own DNS records and certificates automatically.
+name = "annexe-redirect"
+main = "src/index.js"
+compatibility_date = "2026-02-01"
+workers_dev = false
+
+routes = [
+  { pattern = "www.caterhamannexe.co.uk", custom_domain = true },
+  { pattern = "caterhamannexe.com", custom_domain = true },
+  { pattern = "www.caterhamannexe.com", custom_domain = true },
+  { pattern = "caterhamannexe.uk", custom_domain = true },
+  { pattern = "www.caterhamannexe.uk", custom_domain = true },
+]

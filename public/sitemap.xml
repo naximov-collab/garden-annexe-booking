@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://caterhamannexe.co.uk/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://caterhamannexe.co.uk/img/living-room-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://caterhamannexe.co.uk/img/kitchen-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://caterhamannexe.co.uk/img/bedroom-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://caterhamannexe.co.uk/img/sofa-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://caterhamannexe.co.uk/img/dining-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://caterhamannexe.co.uk/img/shower-room-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://caterhamannexe.co.uk/img/exterior-garden-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://caterhamannexe.co.uk/img/exterior-evening-1600.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://caterhamannexe.co.uk/terms/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://caterhamannexe.co.uk/privacy/</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+</urlset>

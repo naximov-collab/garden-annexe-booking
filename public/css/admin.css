@@ -1,0 +1,95 @@
+/* Owner dashboard: extends site.css */
+.admin-main { padding-top: 28px; padding-bottom: 80px; }
+.admin h1 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.admin h2 { font-size: 1.25rem; margin: 0; }
+.card, .panel { background: var(--surface); border: 1px solid var(--line); border-radius: calc(var(--radius) * .7); padding: 20px; margin-bottom: 20px; }
+.narrow { max-width: 420px; margin: 40px auto; }
+.card form, .edit-dialog form { display: grid; gap: 12px; }
+.admin label { display: grid; gap: 4px; font-size: .88rem; font-weight: 600; }
+.admin label.inline { display: inline-flex; align-items: center; gap: 8px; }
+.admin input, .admin select, .admin textarea { font: inherit; font-weight: 400; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); width: 100%; }
+.admin label.inline select { width: auto; }
+.btn-ghost { background: transparent; color: var(--primary); border: 1px solid var(--line); }
+.btn-ghost:hover { background: var(--bg); filter: none; }
+.danger { color: #a3283a; }
+.form-msg { color: #a3283a; font-size: .9rem; min-height: 1.2em; margin: 0; }
+.form-msg.ok { color: var(--primary); }
+
+.admin-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 4px; }
+.admin-top h1 { margin: 0; }
+.admin-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.panel-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
+.panel h2 { margin-bottom: 10px; }
+.panel-head h2 { margin-bottom: 0; }
+
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 16px 0 20px; }
+@media (max-width: 759px) { .tile { padding: 10px; } .tile b { font-size: 1.1rem !important; } .tile:first-child { grid-column: 1 / -1; } .tile:first-child b { font-size: 1.6rem !important; } }
+@media (min-width: 760px) { .tiles { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1100px) { .tiles { grid-template-columns: repeat(7, 1fr); } }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.tile b { display: block; font-family: var(--font-head); font-size: 1.45rem; font-weight: 500; }
+.tile span { font-size: .8rem; color: var(--muted); }
+
+.req-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.req-list li { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--bg); }
+.req-list .grow { flex: 1 1 260px; }
+
+/* Admin calendar */
+#acal .day { cursor: pointer; border-radius: 0; font-size: .85rem; }
+#acal .day.past { opacity: .5; }
+#acal .day.today { font-weight: 800; }
+.src-direct { background: #cfe6da !important; }
+.src-airbnb { background: #f4cfd6 !important; }
+.src-booking { background: #cfdcf2 !important; }
+.src-other { background: #efe2c4 !important; }
+.src-owner { background: repeating-linear-gradient(135deg, #e7e2dd 0 5px, #d6d0ca 5px 10px) !important; }
+.feed { box-shadow: inset 0 0 0 2px #a94f63; }
+.st-request { box-shadow: inset 0 0 0 2px #c79a1e; }
+#acal .day.sel, #acal .day.in-sel { background: var(--primary) !important; color: #fff; }
+#acal .day.in-sel { opacity: .75; }
+.k.feed { background: #fff; }
+.sel-bar { position: sticky; bottom: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; padding: 10px 12px; border-radius: 14px; background: var(--ink); color: #fff; }
+.sel-bar span { flex: 1 1 160px; font-weight: 600; }
+.sel-bar .btn-ghost { color: #fff; border-color: rgba(255,255,255,.4); }
+
+/* Tables */
+.table-wrap { overflow-x: auto; }
+table.data { width: 100%; border-collapse: collapse; font-size: .9rem; }
+table.data th, table.data td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+table.data th { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+table.data td.num, table.data th.num { text-align: right; font-variant-numeric: tabular-nums; }
+table.data tfoot td { font-weight: 700; border-top: 2px solid var(--line); }
+table.clickable tbody tr { cursor: pointer; }
+table.clickable tbody tr:hover { background: var(--bg); }
+.pill { display: inline-block; font-size: .72rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; text-transform: uppercase; letter-spacing: .04em; }
+.pill.direct { background: #cfe6da; } .pill.airbnb { background: #f4cfd6; } .pill.booking { background: #cfdcf2; } .pill.other { background: #efe2c4; } .pill.owner { background: #e7e2dd; }
+.pill.request { background: #fbe6c8; } .pill.cancelled, .pill.declined { background: #eee; color: #777; }
+.empty { color: var(--muted); padding: 14px 4px; }
+
+/* Edit dialog */
+.edit-dialog { border: 0; border-radius: 18px; padding: 0; width: min(640px, 94vw); max-height: 92vh; }
+.edit-dialog::backdrop { background: rgba(20, 30, 25, .55); }
+.edit-dialog form { padding: 22px; }
+.grid2 { display: grid; gap: 12px; }
+@media (min-width: 560px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+.dialog-actions { display: flex; gap: 8px; align-items: center; }
+.dialog-actions .spacer { flex: 1; }
+.is-block .stay-only { display: none; }
+
+/* Pricing panel */
+.pricing-form fieldset { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px 14px; margin: 0 0 14px; min-width: 0; }
+.pricing-form legend { font-weight: 700; padding: 0 6px; }
+.grid4 { display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 900px) { .grid4 { grid-template-columns: repeat(4, 1fr); } }
+.check-inline { display: flex !important; flex-direction: row; align-items: center; gap: 8px; }
+.check-inline input { width: auto; }
+.rows { display: grid; gap: 8px; margin-bottom: 10px; }
+.price-row { display: grid; gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; padding: 10px; background: var(--bg); border-radius: 12px; }
+.price-row .row-del { justify-self: end; }
+@media (min-width: 900px) {
+  .price-row[data-kind="los"] { grid-template-columns: 1fr 1fr auto; max-width: 520px; }
+  .price-row[data-kind="season"] { grid-template-columns: 1.4fr 1fr 1fr 1.2fr 1.1fr auto; }
+  .price-row[data-kind="override"] { grid-template-columns: 1.1fr 1.1fr .8fr 1fr 1.4fr auto; }
+}
+#acal .day .p { font-size: .6rem; }
+.price-row input { min-width: 0; }

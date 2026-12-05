@@ -1,0 +1,38 @@
+{
+  "_readme": "Single source of truth for prices, rules and contact details. Values marked TODO are placeholders — replace before launch. This file is public, so never put secrets here.",
+  "siteUrl": "https://caterhamannexe.co.uk",
+  "name": "The Garden Annexe",
+  "locality": "Caterham Valley, Surrey",
+  "placeholderPrices": true,
+  "currency": "GBP",
+  "nightlyRate": 95,
+  "weekendNightlyRate": 110,
+  "cleaningFee": 35,
+  "minNights": 2,
+  "maxGuests": 4,
+  "checkInTime": "15:00",
+  "checkOutTime": "10:00",
+  "bookingWindowMonths": 12,
+  "deposit": {
+    "enabled": false,
+    "amount": 200,
+    "_note": "Card hold, not a charge. Placed shortly before check-in, released after check-out once the annexe has been checked."
+  },
+  "payments": {
+    "enabled": false,
+    "provider": "stripe",
+    "_note": "Leave false until Stripe keys are added as Cloudflare secrets. While false, the site takes booking requests only."
+  },
+  "contact": {
+    "email": "",
+    "phoneDisplay": "",
+    "whatsapp": ""
+  },
+  "_todo": [
+    "nightlyRate / weekendNightlyRate / cleaningFee: set your real prices",
+    "deposit.amount: set your deposit",
+    "minNights, checkInTime, checkOutTime: confirm",
+    "contact.*: your own email and WhatsApp number (international format, no +). Contact links stay hidden while these are blank",
+    "siteUrl: the domain you buy"
+  ]
+}

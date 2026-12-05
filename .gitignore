@@ -1,0 +1,11 @@
+# Private material — never commit (full address, lockbox code, Wi-Fi password, 700 MB of originals)
+Photos/
+*.pdf
+
+# Secrets and local tooling
+.dev.vars
+.env*
+node_modules/
+.wrangler/
+.DS_Store
+Thumbs.db

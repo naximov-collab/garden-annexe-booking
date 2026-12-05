@@ -1,0 +1,33 @@
+# Cloudflare Pages project "garden-annexe". Deploy with:  wrangler pages deploy --branch main
+name = "garden-annexe"
+pages_build_output_dir = "public"
+compatibility_date = "2026-02-01"
+
+[vars]
+# "true" lets guests send booking requests. They're saved in the owner dashboard (and emailed, if set up below).
+BOOKINGS_LIVE = "false"
+
+# Bookings, blocks, requests and income history (free D1 database).
+# Schema changes:  wrangler d1 migrations apply annexe --remote
+[[d1_databases]]
+binding = "DB"
+database_name = "annexe"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+# --- Optional, switch on later (all free-tier) ------------------------------
+# Booking request emails via Cloudflare Email Routing (Pages support unconfirmed), or use RESEND_API_KEY instead:
+# [[send_email]]
+# name = "BOOKING_EMAIL"
+# destination_address = "you@example.com"
+# And set in [vars]:  NOTIFY_TO = "you@example.com"   NOTIFY_FROM = "bookings@caterhamannexe.co.uk"
+#
+# Secrets go in the dashboard (Settings > Variables and Secrets) or `wrangler pages secret put NAME`.
+# They never go in this file:
+#   ADMIN_PASSWORD         your owner-dashboard password (choose a long one)
+#   SESSION_SECRET         64 random characters, signs the login cookie
+#   ICAL_URLS              comma-separated Airbnb + Booking.com calendar export links
+#   ADMIN_TOKEN            32+ random characters, for owner-only deposit and checkout API calls
+#   STRIPE_SECRET_KEY      sk_test_... first, sk_live_... later
+#   STRIPE_WEBHOOK_SECRET  whsec_...
+#   RESEND_API_KEY         optional email sender

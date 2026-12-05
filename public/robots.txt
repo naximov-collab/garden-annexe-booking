@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /api/
+Disallow: /deposit/
+Disallow: /admin/
+
+Sitemap: https://caterhamannexe.co.uk/sitemap.xml
